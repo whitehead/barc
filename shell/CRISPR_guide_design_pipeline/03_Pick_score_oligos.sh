@@ -88,7 +88,7 @@ for bed in *.bed
 do
 	sample=`basename $bed | perl -pe 's/.+exons_bed_//; s/\.bed//'`
 	echo "Processing $sample (into $GENOME_COMMON_NAME.$sample.tsv -o $GENOME_COMMON_NAME.$sample.offs.tsv)..."
-	sbatch --partition=20 --job-name=cr_${sample} --mem=16G --wrap "/nfs/BaRC_Public/CRISPOR/crisporWebsite/crispor.py $UCSC_GENOME $bed $GENOME_COMMON_NAME.$sample.tsv -o offs/$GENOME_COMMON_NAME.$sample.offs.tsv"
+	sbatch --partition=20 --job-name=cr_${sample} --mem=16G --wrap "crispor.py $UCSC_GENOME $bed $GENOME_COMMON_NAME.$sample.tsv -o offs/$GENOME_COMMON_NAME.$sample.offs.tsv"
 done
 # Exit from virtual environment
 conda deactivate
