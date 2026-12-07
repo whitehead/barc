@@ -16,7 +16,7 @@ cd $UCSC_GENOME
 ###
 ###
 
-# Get genome from Ensembl 103
+# Get genome from Ensembl
 echo Downloading genome sequence ....
 wget $GENOME_SEQUENCE_SOURCE
 gunzip $GENOME_FILE
