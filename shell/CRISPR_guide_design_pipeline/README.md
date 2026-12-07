@@ -1,25 +1,24 @@
-###
-###  This file lists all of the high-level commands and usage
-###    required to run the CRISPR design pipeline.
-###
-###  Authors: George Bell, Prat Thiru, Troy Whitfield, Bingbing Yuan, Xinlei Gao (Whitehead Bioinformatics and Research Computing)
-###    building on the contributions of Maximilian Haeussler (CRISPOR) and
-###                                     Genya Frenkel (main code behind steps 4 - 10)
-###
-###  Ideally, after configuration, each of these steps (1 - 11) can be executed with one command.
-###  More realistically, the commands in each of these *.sh files may need to be debugged. 
-###  As a result, we recommend, pasting shell commands into your terminal and checking for errors.
-###  Configuration includes setting variables at the top of several steps (in the EXPORT commands).
-###
-###  BaRC can run this code for any Whitehead scientists interested in designing custom CRISPR guides.
-###  Scientists can use it too, and BaRC is happy to help with any problems and questions.
-###
-###  Some of the pipeline needs to be run on a server with access to a slurm cluster.
-###  Part of the CRISPOR genome creation (step 3) requires a computer with python2.
-###
-###  Version 1.0: December 22, 2021
-###  Version 1.1: August 26, 2024
-###
+This set of commands lets one design genome-wide or other large-scale set of CRISPR-Cas guides for screening.
+
+Below are all of the high-level commands and usage required to run the CRISPR design pipeline.
+
+Authors: George Bell, Prat Thiru, Troy Whitfield, Bingbing Yuan, Xinlei Gao (Whitehead Bioinformatics and Research Computing)
+         building on the contributions of Maximilian Haeussler (CRISPOR) and Genya Frenkel (main code behind steps 4 - 10)
+
+Ideally, after configuration, each of these steps (1 - 11) can be executed with one command.
+More realistically, the commands in each of these *.sh files may need to be debugged. 
+As a result, we recommend, pasting shell commands into your terminal and checking for errors.
+Configuration includes setting variables at the top of several steps (in the EXPORT commands).
+
+BaRC can run this code for any Whitehead scientists interested in designing custom CRISPR guides.
+Scientists can use it too, and BaRC is happy to help with any problems and questions.
+
+Some of the pipeline needs to be run on a server with access to a slurm cluster.
+Part of the CRISPOR genome creation (step 3) requires a computer with python2.
+
+Version 1.0: December 22, 2021
+Version 1.1: August 26, 2024
+
 
 # Go to the working directory for CRISPR guide design from a specific genome
 cd /PATH/TO/THIS/DIRECTORY/YOUR_GENOME
