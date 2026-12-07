@@ -41,11 +41,11 @@ gtfToGenePred $WORKING_DIR/01_Get_selected_genes/$GTF_NAME.CDS_only.gtf $CRISPOR
 
 echo Make segments file for CRISPOR genome, which is hard to get right the first time ...
 # Why does this not work (with genome description as a variable)?
-# /nfs/BaRC_Public/CRISPOR/crisporWebsite/tools/crisporAddGenome fasta $CRISPOR_GENOMES/$UCSC_GENOME/$UCSC_GENOME.fa --desc='$GENOME_DESCRIPTION' --gff=$WORKING_DIR/01_Get_selected_genes/$GFF3_NAME_GFF3
+# crisporAddGenome fasta $CRISPOR_GENOMES/$UCSC_GENOME/$UCSC_GENOME.fa --desc='$GENOME_DESCRIPTION' --gff=$WORKING_DIR/01_Get_selected_genes/$GFF3_NAME_GFF3
 # Instead we need to add 4 fields of the genome description by hand
 # Note that crisporAddGenome is python3, whereas the old crisprAddGenome (note the missing 'o') was python2
 PATH="$PATH:$CODE_DIR"
-/nfs/BaRC_Public/CRISPOR/crisporWebsite/tools/crisporAddGenome fasta $CRISPOR_GENOMES/$UCSC_GENOME/$UCSC_GENOME.fa --desc="Loxafr3.0|Loxodonta africana|elephant|Mar 2010" --gff=$WORKING_DIR/01_Get_selected_genes/$GFF3_NAME_GFF3
+crisporAddGenome fasta $CRISPOR_GENOMES/$UCSC_GENOME/$UCSC_GENOME.fa --desc="Loxafr3.0|Loxodonta africana|elephant|Mar 2010" --gff=$WORKING_DIR/01_Get_selected_genes/$GFF3_NAME_GFF3
 # Note that this takes a while
 
 # Run these commands (interactively) on an Ubuntu 18 mode (with python2)
@@ -81,8 +81,7 @@ rename 's/$/\.bed/' *
 # CRISPOR guide design command: run all exon BED files
 echo Sending lots of CRISPOR jobs to the slurm cluster ....
 
-# Set up virtual environment to run CRISPOR
-. /nfs/BaRC_Public/conda/start_barc_conda
+# Set up virtual environment to run CRISPOR (which requires python2)
 conda activate CRISPOR52
 mkdir offs
 for bed in *.bed
