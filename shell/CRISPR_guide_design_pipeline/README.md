@@ -16,6 +16,8 @@ Scientists can use it too, and BaRC is happy to help with any problems and quest
 Some of the pipeline needs to be run on a server with access to a slurm cluster.
 Part of the CRISPOR genome creation (step 3) requires a computer with python2.
 
+This pipeline was run using CRISPOR version 5.2 from https://github.com/maximilianh/crisporWebsite
+
 Version 1.0: December 22, 2021
 Version 1.1: August 26, 2024
 
